@@ -69,14 +69,14 @@ git clone https://github.com/yourusername/openlane_ai_agent.git
 cd openlane_ai_agent
 
 # Create virtual environment
-python -m venv venv
+python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install dependencies
-pip install -r requirements.txt
+sudo pip install -r requirements.txt
 
 # Install package in development mode
-pip install -e .
+sudo pip install -e .
 ```
 
 ### Environment Configuration
@@ -97,13 +97,13 @@ OPENLANE_DOCKER_IMAGE=efabless/openlane2:latest
 
 ```bash
 # Generate design from natural language
-python -m src.cli \
+python3 -m src.cli \
   --design "8-bit counter with enable and reset" \
   --clock 5.0 \
   --output ./my_designs
 
 # With verbose logging
-python -m src.cli \
+python3 -m src.cli \
   --design "4-to-1 multiplexer" \
   --output ./my_designs \
   --verbose
